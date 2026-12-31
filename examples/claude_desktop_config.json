@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "yahoo-mail": {
+      "command": "node",
+      "args": ["/absolute/path/to/yahoo-mail-mcp/dist/cli.js"],
+      "env": {
+        "YAHOO_EMAIL": "you@yahoo.com",
+        "YAHOO_APP_PASSWORD": "your-app-password"
+      }
+    }
+  }
+}

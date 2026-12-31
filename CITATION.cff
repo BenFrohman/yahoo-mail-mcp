@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "yahoo-mail-mcp: an open-source MCP server for Yahoo Mail"
+type: software
+authors:
+  - family-names: Frohman
+    given-names: Benjamin
+    orcid: "https://orcid.org/0009-0006-7068-3718"
+license: MIT
+repository-code: "https://github.com/BenFrohman/yahoo-mail-mcp"
+version: 0.1.0
+date-released: "2026-12-31"
