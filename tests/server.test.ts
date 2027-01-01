@@ -286,7 +286,7 @@ test("refuses plaintext connections unless local test mode is enabled", async ()
 });
 
 test("Streamable HTTP serves tools and enforces the bearer token", async () => {
-  const { startHttp } = await import("../dist/cli.js");
+  const { startHttp } = await import(new URL("../../dist/cli.js", import.meta.url).href);
   process.env.YAHOO_EMAIL = USER;
   const http = await startHttp("127.0.0.1", 0, "test-token");
   const port = (http.address() as any).port;

@@ -322,11 +322,11 @@ export class MockImapServer {
     };
 
     sock.on("data", (d) => {
-      buf = Buffer.concat([buf, d]);
+      buf = Buffer.concat([buf, Buffer.from(d)]);
       for (;;) {
         if (pendingLiteral) {
           if (buf.length < pendingLiteral.size) return;
-          const lit = buf.subarray(0, pendingLiteral.size);
+          const lit = Buffer.from(buf.subarray(0, pendingLiteral.size));
           buf = buf.subarray(pendingLiteral.size);
           // consume trailing CRLF after literal
           const nl = buf.indexOf("\r\n");

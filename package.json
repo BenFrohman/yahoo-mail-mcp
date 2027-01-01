@@ -20,9 +20,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "test": "npm run build && node --experimental-strip-types --test tests/*.test.ts",
-    "test:only": "node --experimental-strip-types --test tests/*.test.ts"
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "test": "npm run build && node --test dist-test/tests/*.test.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
